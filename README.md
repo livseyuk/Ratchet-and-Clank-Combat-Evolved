@@ -33,7 +33,7 @@ On an Xbox controller or keyboard and mouse.
 
 ## How to install
 
-1. Open [the latest release](https://github.com/livseyuk/Ratchet-and-Clank-Combat-Evolved/releases/latest) and download the zip named like `RCHalo-0.39-cbcbd4a3.zip` (about 92 MB; Windows shows about 87 MB). It is the first file under Assets. Not "Source code (zip)", and you don't need the other files: they are source code that some licences ask us to offer.
+1. Open [the latest release](https://github.com/livseyuk/Ratchet-and-Clank-Combat-Evolved/releases/latest) and download the zip named like `RCHalo-0.39-cbcbd4a3.zip` (about 92 MB; Windows shows about 87 MB). It is the biggest file under Assets. Not "Source code (zip)", and you don't need the other files: they are source code that some licences ask us to offer.
 2. Right-click the zip, choose **Properties**, tick **Unblock** if it is there, and press **OK**.
 3. Extract it to a short folder such as `C:\Games`.
 4. Run **R&C Halo.exe** (inside the download everything still goes by that older name), choose your disc image, and press **Build**.
