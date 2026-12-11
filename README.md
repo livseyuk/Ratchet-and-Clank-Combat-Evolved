@@ -20,7 +20,7 @@ On an Xbox controller or keyboard and mouse.
 
 ## You bring the games
 
-**No game data is included**: no levels, models, textures, sounds or discs of either game. You own Going Commando and Halo; setup reads them and builds the rest on your PC while you go and make a cup of tea (or several: it takes an hour or more). Please don't post or ask for game files or disc images here.
+**No game data is included**: no levels, models, textures, sounds or discs of either game. You own Going Commando and Halo; setup reads them and builds the rest on your PC while you go and make a cup of tea (or several: it takes an hour or more). Please don't post or ask for game files or disc images here. The game program itself does hold some menu text and pictures: see "What the download does hold" below.
 
 ## What you need
 
@@ -33,7 +33,7 @@ On an Xbox controller or keyboard and mouse.
 
 ## How to install
 
-1. Open [the latest release](https://github.com/livseyuk/Ratchet-and-Clank-Combat-Evolved/releases/latest) and download the zip named like `RCHalo-0.39-9f7dfd14.zip` (about 96 MB; Windows shows about 91 MB). It is the first file under Assets. Not "Source code (zip)", and you don't need the other files: they are source code that some licences ask us to offer.
+1. Open [the latest release](https://github.com/livseyuk/Ratchet-and-Clank-Combat-Evolved/releases/latest) and download the zip named like `RCHalo-0.39-cbcbd4a3.zip` (about 92 MB; Windows shows about 87 MB). It is the first file under Assets. Not "Source code (zip)", and you don't need the other files: they are source code that some licences ask us to offer.
 2. Right-click the zip, choose **Properties**, tick **Unblock** if it is there, and press **OK**.
 3. Extract it to a short folder such as `C:\Games`.
 4. Run **R&C Halo.exe** (inside the download everything still goes by that older name), choose your disc image, and press **Build**.
